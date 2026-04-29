@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checklist - OnboardEase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#510017",
+                        "tertiary": "#006382",
+                        "on-primary": "#f4f1ff",
+                        "surface-variant": "#e1d8ff",
+                        "primary-fixed-dim": "#8885ff",
+                        "surface-container-highest": "#e1d8ff",
+                        "secondary-fixed-dim": "#dbb4ff",
+                        "outline": "#79719d",
+                        "outline-variant": "#b0a7d6",
+                        "on-tertiary-fixed": "#003041",
+                        "tertiary-container": "#7bd1fa",
+                        "tertiary-dim": "#005672",
+                        "inverse-on-surface": "#a097c5",
+                        "error-dim": "#a70138",
+                        "on-error": "#ffefef",
+                        "secondary-fixed": "#e5c6ff",
+                        "on-primary-fixed-variant": "#1a0099",
+                        "on-surface-variant": "#5e5680",
+                        "on-background": "#302950",
+                        "surface-bright": "#faf4ff",
+                        "secondary": "#8126cf",
+                        "error": "#b41340",
+                        "on-surface": "#302950",
+                        "surface-container-high": "#e6deff",
+                        "primary": "#4a40e0",
+                        "on-secondary-fixed": "#4f0089",
+                        "on-tertiary": "#e5f5ff",
+                        "primary-fixed": "#9795ff",
+                        "on-secondary-container": "#6900b4",
+                        "on-primary-container": "#14007e",
+                        "tertiary-fixed-dim": "#6cc3eb",
+                        "surface-dim": "#d8ceff",
+                        "surface-container": "#ece4ff",
+                        "surface": "#faf4ff",
+                        "primary-dim": "#3d30d4",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-dim": "#740ec2",
+                        "on-primary-fixed": "#000000",
+                        "primary-container": "#9795ff",
+                        "background": "#faf4ff",
+                        "on-secondary": "#fbefff",
+                        "surface-tint": "#4a40e0",
+                        "on-tertiary-fixed-variant": "#004f69",
+                        "secondary-container": "#e5c6ff",
+                        "inverse-surface": "#0f072e",
+                        "on-tertiary-container": "#00465d",
+                        "on-secondary-fixed-variant": "#7511c3",
+                        "error-container": "#f74b6d",
+                        "surface-container-low": "#f4eeff",
+                        "tertiary-fixed": "#7bd1fa",
+                        "inverse-primary": "#8582ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        ::-webkit-scrollbar { width: 0; background: transparent; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf4ff]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_4px_20px_rgba(74,64,224,0.05)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container/20 ring-2 ring-primary/20">
+<img class="w-full h-full object-cover" data-alt="Professional headshot of a young male employee with a warm friendly smile in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA9gdoK2AtYdMGQA_3E1u0-Oz__2ttR5yw_KAIJv3fwao9D_oR2BQljl1xnGsLCTePXJ_69dNA6UIpyVcVnycj8URkq143WYpAtutVhMD2pHKQcHvC0zSk9oCswx91BeMhzB6gMXm2hrijTsgs47D9tDzqn29sUuDcHhYdEz6f5G6U2jdrOJx0B0JCkRfxSFQXDyjdBE_BxtqNu4W0IsUyEMkjAyLB8o_ivokdTR4JzArK6ZY6wGfEjghtoHq28JTQqZJ2P64H4y3l"/>
+</div>
+<h1 class="text-2xl font-black text-[#4a40e0] dark:text-[#9795ff] tracking-tighter">OnboardEase</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-indigo-50/50 transition-all active:scale-90">
+<span class="material-symbols-outlined text-[#4a40e0]" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-4xl mx-auto">
+<!-- Progress Hero Section -->
+<section class="mb-12">
+<div class="mb-4">
+<span class="text-primary-fixed-dim font-bold tracking-widest text-xs uppercase">Your Journey So Far</span>
+<h2 class="text-[2.75rem] leading-[1.1] font-black tracking-tighter text-on-background mt-2">Almost there, Alex!</h2>
+</div>
+<div class="bg-surface-container-low rounded-xl p-8 relative overflow-hidden">
+<div class="flex justify-between items-end mb-4">
+<div>
+<span class="text-4xl font-black text-primary">64%</span>
+<span class="text-on-surface-variant font-medium ml-1">Complete</span>
+</div>
+<span class="text-sm font-semibold text-on-surface-variant">Day 4 of 7</span>
+</div>
+<!-- Thick Progress Bar -->
+<div class="h-6 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary to-tertiary-container rounded-full" style="width: 64%;"></div>
+</div>
+<!-- Abstract Decorative Element -->
+<div class="absolute -right-8 -top-8 w-32 h-32 bg-primary/5 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Day Selection / Bento Tabs -->
+<div class="flex gap-4 mb-8 overflow-x-auto pb-4 scrollbar-hide">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-bold shadow-lg shadow-primary/20 flex-shrink-0 transition-transform active:scale-95">Day 4</button>
+<button class="bg-surface-container-low text-on-surface-variant px-8 py-3 rounded-full font-semibold flex-shrink-0 hover:bg-surface-container-high transition-colors">Day 5</button>
+<button class="bg-surface-container-low text-on-surface-variant px-8 py-3 rounded-full font-semibold flex-shrink-0 hover:bg-surface-container-high transition-colors">Day 6</button>
+<button class="bg-surface-container-low text-on-surface-variant px-8 py-3 rounded-full font-semibold flex-shrink-0 hover:bg-surface-container-high transition-colors">Day 7</button>
+</div>
+<!-- Task List - High End Card Layout -->
+<div class="space-y-6">
+<!-- Day 4 Header -->
+<div class="flex items-center gap-4">
+<div class="h-[1px] flex-grow bg-outline-variant/30"></div>
+<span class="text-outline font-bold text-xs uppercase tracking-widest">Tasks for today</span>
+<div class="h-[1px] flex-grow bg-outline-variant/30"></div>
+</div>
+<!-- Task Card 1 (Completed) -->
+<div class="glass-card rounded-xl p-6 flex items-start gap-5 shadow-sm border-l-8 border-secondary-container">
+<div class="w-12 h-12 flex-shrink-0 bg-secondary/10 rounded-lg flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-lg font-bold text-on-surface leading-tight">Sync with Team Lead</h3>
+<p class="text-on-surface-variant text-sm mt-1 leading-relaxed">Brief 15-minute intro call with your manager to align on Q3 goals.</p>
+<div class="mt-4 flex items-center gap-3">
+<span class="px-3 py-1 bg-secondary-container text-on-secondary-container text-[10px] font-black uppercase rounded-full">Completed</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-secondary/30 flex items-center justify-center bg-secondary">
+<span class="material-symbols-outlined text-white text-sm" data-icon="check">check</span>
+</div>
+</div>
+<!-- Task Card 2 (In Progress) -->
+<div class="bg-surface-container-lowest rounded-xl p-6 flex items-start gap-5 shadow-[0_10px_30px_rgba(48,41,80,0.04)] ring-1 ring-primary/5">
+<div class="w-12 h-12 flex-shrink-0 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="security">security</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-lg font-bold text-on-surface leading-tight">Security &amp; Compliance Module</h3>
+<p class="text-on-surface-variant text-sm mt-1 leading-relaxed">Complete the 3rd chapter of the Mandatory Security Awareness training.</p>
+<div class="mt-4 flex items-center gap-3">
+<span class="px-3 py-1 bg-primary-container/20 text-primary font-bold text-[10px] uppercase rounded-full">Action Required</span>
+<span class="text-[10px] font-bold text-outline uppercase tracking-tight">Approx. 20 min</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-outline-variant/30 flex items-center justify-center hover:bg-primary-container/20 transition-all cursor-pointer group">
+<span class="material-symbols-outlined text-transparent group-hover:text-primary transition-colors text-sm" data-icon="check">check</span>
+</div>
+</div>
+<!-- Task Card 3 (Pending) -->
+<div class="bg-surface-container-lowest rounded-xl p-6 flex items-start gap-5 shadow-[0_10px_30px_rgba(48,41,80,0.04)] ring-1 ring-primary/5">
+<div class="w-12 h-12 flex-shrink-0 bg-tertiary/10 rounded-lg flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined" data-icon="badge">badge</span>
+</div>
+<div class="flex-grow">
+<h3 class="text-lg font-bold text-on-surface leading-tight">Digital ID Collection</h3>
+<p class="text-on-surface-variant text-sm mt-1 leading-relaxed">Upload a professional headshot for your company digital badge and directory.</p>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-outline-variant/30 flex items-center justify-center hover:bg-primary-container/20 transition-all cursor-pointer group">
+<span class="material-symbols-outlined text-transparent group-hover:text-primary transition-colors text-sm" data-icon="check">check</span>
+</div>
+</div>
+<!-- Image Accent / Bento Style -->
+<div class="grid grid-cols-2 gap-6 mt-8">
+<div class="rounded-xl overflow-hidden h-40 relative group cursor-pointer">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern collaborative workspace with colorful furniture and plants in a sunlit atrium" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBimZq5RuUXYzIP1OlXB5e1WOdLmdP54f4abqCnGA_C6tvFzBIAnU8uOYTu6bKwnT5-bJo-o_eRDkVZT-mtF0jlEVuoBbcfOPn29-VdR7wwpQLRIp-1bF821n4ZX6S2ITpikK4MGmmEpYfj3SUrAvucWhc2FvrxZE8Sf-y_pzc3TEGG0fUjBgKs4RMKRWIJNQXRZyAmAnNlWZcBPthMgLVZkIpmg2EBSGy8DnfE_2Dyn7_wLvOOaRBCZsypYNEspxFsamJqjnKzc5Un"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-4">
+<span class="text-white text-xs font-bold">Office Tour Video</span>
+</div>
+</div>
+<div class="bg-tertiary-container rounded-xl p-6 flex flex-col justify-between">
+<span class="material-symbols-outlined text-on-tertiary-container text-4xl" data-icon="rocket_launch">rocket_launch</span>
+<p class="text-on-tertiary-container font-black text-lg tracking-tighter leading-none mt-2">Ready for the deep dive?</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-2xl z-50 shadow-[0_-10px_40px_rgba(48,41,80,0.06)] rounded-t-[3rem]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</a>
+<!-- ACTIVE TAB -->
+<a class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/40 text-[#4a40e0] dark:text-indigo-200 rounded-full px-6 py-2 transition-all active:scale-95 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="fact_check" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Checklist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Team</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">FAQs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

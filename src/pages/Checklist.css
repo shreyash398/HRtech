@@ -1,0 +1,259 @@
+/* ═══════════════════════════════════════════════════
+   Checklist — Polished Premium Styles
+   ═══════════════════════════════════════════════════ */
+
+.checklist-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding-bottom: 2rem;
+}
+
+/* ── Progress Hero ── */
+.cl-progress-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.cl-hero-text {
+  text-align: left;
+}
+
+.cl-tag {
+  display: inline-block;
+  font-size: 0.625rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--primary);
+  background: rgba(74, 64, 224, 0.08);
+  padding: 0.3rem 0.875rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.cl-hero-title {
+  font-size: 1.75rem;
+  font-weight: 900;
+  color: var(--on-surface);
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0;
+}
+
+/* ── Progress Card ── */
+.cl-progress-card {
+  padding: 1.75rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px rgba(74, 64, 224, 0.08);
+}
+
+.cl-progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+.cl-progress-left {
+  display: flex;
+  align-items: baseline;
+  gap: 0.375rem;
+}
+
+.cl-big-num {
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: var(--primary);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.cl-sub-text {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+}
+
+.cl-day-count {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--outline);
+}
+
+.cl-progress-track {
+  height: 10px;
+  background: rgba(74, 64, 224, 0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.cl-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4F46E5, #7C3AED);
+  box-shadow: 0 0 16px rgba(74, 64, 224, 0.35);
+}
+
+/* ── Day Tabs ── */
+.cl-day-tabs {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.25rem;
+  background: rgba(236, 228, 255, 0.5);
+  border-radius: 999px;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.cl-day-tab {
+  padding: 0.5rem 1.25rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--on-surface-variant);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cl-day-tab.active {
+  background: white;
+  color: var(--primary);
+  box-shadow: 0 2px 12px rgba(74, 64, 224, 0.12);
+}
+
+/* ── Section Divider ── */
+.cl-task-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cl-section-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cl-divider-label {
+  font-size: 0.625rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--outline);
+  white-space: nowrap;
+}
+
+.cl-divider-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(176, 167, 214, 0.2);
+}
+
+/* ── Task List ── */
+.cl-task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cl-task-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+  padding: 1.25rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.cl-task-card:hover {
+  background: rgba(255, 255, 255, 0.85);
+  transform: translateX(4px);
+  box-shadow: 0 6px 24px rgba(74, 64, 224, 0.08);
+}
+
+.cl-task-card.completed {
+  border-left: 4px solid rgba(129, 38, 207, 0.3);
+  background: rgba(129, 38, 207, 0.03);
+}
+
+.cl-task-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cl-task-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.cl-task-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--on-surface);
+  line-height: 1.3;
+  margin: 0;
+}
+
+.cl-task-desc {
+  font-size: 0.75rem;
+  color: var(--on-surface-variant);
+  line-height: 1.5;
+  margin-top: 0.25rem;
+}
+
+.cl-task-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.625rem;
+}
+
+.cl-badge {
+  font-size: 0.5625rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.625rem;
+  border-radius: 999px;
+}
+
+.cl-badge.completed {
+  background: rgba(129, 38, 207, 0.1);
+  color: #8126cf;
+}
+
+.cl-badge.action {
+  background: rgba(74, 64, 224, 0.08);
+  color: var(--primary);
+}
+
+.cl-time {
+  font-size: 0.5625rem;
+  font-weight: 700;
+  color: var(--outline);
+  text-transform: uppercase;
+}
+
+.cl-task-check {
+  padding-top: 0.125rem;
+  flex-shrink: 0;
+}

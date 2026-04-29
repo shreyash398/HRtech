@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">OnboardEase</string>
+    <string name="title_activity_main">OnboardEase</string>
+    <string name="package_name">com.onboardease.app</string>
+    <string name="custom_url_scheme">com.onboardease.app</string>
+</resources>

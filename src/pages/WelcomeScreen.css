@@ -1,0 +1,194 @@
+.welcome-screen {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  padding-bottom: var(--spacing-xl);
+}
+
+.welcome-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg) 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: var(--surface-container);
+  color: var(--primary);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.welcome-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--on-surface);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.text-gradient-primary {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.welcome-desc {
+  font-size: 1.125rem;
+  color: var(--on-surface-variant);
+  font-weight: 500;
+  max-width: 90%;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  width: 100%;
+  margin-top: var(--spacing-md);
+}
+
+.secondary-action-button {
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-full);
+  background-color: var(--surface-container-low);
+  color: var(--on-surface-variant);
+  font-weight: 700;
+  transition: background-color 0.2s;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: var(--spacing-lg);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: float 6s ease-in-out infinite;
+}
+
+.feature-card:nth-child(2) {
+  animation-delay: 2s;
+}
+
+.feature-card:nth-child(3) {
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.feature-card:active {
+  transform: scale(0.98);
+}
+
+.feature-card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--on-surface);
+}
+
+.feature-card p {
+  font-size: 0.875rem;
+  color: var(--on-surface-variant);
+  line-height: 1.5;
+}
+
+.progress-mini {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.progress-mini-track {
+  height: 8px;
+  background-color: var(--surface-container-low);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.easey-card {
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+  background: var(--gradient-primary);
+  color: white;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 20px 40px rgba(79, 70, 229, 0.3);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.easey-card:hover {
+  transform: scale(1.02) translateY(-5px);
+  box-shadow: 0 30px 60px rgba(79, 70, 229, 0.4);
+}
+
+.progress-mini-bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--secondary), var(--tertiary-container));
+  border-radius: var(--radius-full);
+}
+
+.progress-mini-label {
+  font-size: 0.625rem;
+  font-weight: 800;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.link-action {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.875rem;
+}
+
+.resource-icons {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.icon-badge {
+  width: 32px;
+  height: 32px;
+  background-color: var(--surface-container-low);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--on-surface-variant);
+}
+
+@media (min-width: 640px) {
+  .hero-actions {
+    flex-direction: row;
+    width: auto;
+  }
+  
+  .feature-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

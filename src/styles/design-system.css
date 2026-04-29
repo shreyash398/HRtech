@@ -1,0 +1,153 @@
+
+:root {
+  /* Core Colors */
+  --primary: #4a40e0;
+  --primary-container: #9795ff;
+  --primary-dim: #3d30d4;
+  --on-primary: #f4f1ff;
+  
+  --secondary: #8126cf;
+  --secondary-container: #e5c6ff;
+  --on-secondary: #fbefff;
+  
+  --tertiary: #006382;
+  --tertiary-container: #7bd1fa;
+  --on-tertiary: #e5f5ff;
+  
+  --background: #faf4ff;
+  --on-background: #302950;
+  
+  --surface: #faf4ff;
+  --surface-bright: #faf4ff;
+  --surface-dim: #d8ceff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f4eeff;
+  --surface-container: #ece4ff;
+  --surface-container-high: #e6deff;
+  --surface-container-highest: #e1d8ff;
+  --on-surface: #302950;
+  --on-surface-variant: #5e5680;
+  
+  --outline: #79719d;
+  --outline-variant: rgba(176, 167, 214, 0.15);
+  
+  --error: #b41340;
+  --error-container: #f74b6d;
+  --on-error: #ffefef;
+
+  /* Typography */
+  --font-family: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --sans: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --heading: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  
+  /* Layout */
+  --radius-full: 9999px;
+  --radius-xl: 3rem;
+  --radius-lg: 2rem;
+  --radius-md: 1.5rem;
+  --radius-sm: 0.5rem;
+  
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  
+  /* Shadows */
+  --shadow-ambient: 0 20px 40px rgba(48, 41, 80, 0.06);
+  --shadow-lift: 0 10px 20px rgba(48, 41, 80, 0.04);
+  --shadow-premium: 0 30px 60px rgba(74, 64, 224, 0.15);
+
+  /* Premium Gradients */
+  --gradient-mesh: radial-gradient(at 0% 0%, rgba(74, 64, 224, 0.15) 0, transparent 50%),
+                   radial-gradient(at 50% 0%, rgba(129, 38, 207, 0.1) 0, transparent 50%),
+                   radial-gradient(at 100% 0%, rgba(0, 99, 130, 0.1) 0, transparent 50%);
+  
+  --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.3));
+  --gradient-primary: linear-gradient(135deg, #4F46E5 0%, #7C3AED 100%);
+  --gradient-secondary: linear-gradient(135deg, #8126cf 0%, #e5c6ff 100%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  background-color: var(--background);
+  background-image: var(--gradient-mesh);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--background);
+  color: var(--on-background);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, textarea {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+/* Glassmorphism Classes */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--outline-variant);
+}
+
+.glass-dark {
+  background: rgba(48, 41, 80, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--outline-variant);
+}
+
+/* Animation Utilities */
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Gradient Utility */
+.primary-gradient {
+  background: linear-gradient(135deg, var(--primary), var(--primary-container));
+}
+
+.secondary-gradient {
+  background: linear-gradient(135deg, var(--secondary), var(--tertiary-container));
+}

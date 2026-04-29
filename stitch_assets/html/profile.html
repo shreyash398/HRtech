@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#510017",
+                    "tertiary": "#006382",
+                    "on-primary": "#f4f1ff",
+                    "surface-variant": "#e1d8ff",
+                    "primary-fixed-dim": "#8885ff",
+                    "surface-container-highest": "#e1d8ff",
+                    "secondary-fixed-dim": "#dbb4ff",
+                    "outline": "#79719d",
+                    "outline-variant": "#b0a7d6",
+                    "on-tertiary-fixed": "#003041",
+                    "tertiary-container": "#7bd1fa",
+                    "tertiary-dim": "#005672",
+                    "inverse-on-surface": "#a097c5",
+                    "error-dim": "#a70138",
+                    "on-error": "#ffefef",
+                    "secondary-fixed": "#e5c6ff",
+                    "on-primary-fixed-variant": "#1a0099",
+                    "on-surface-variant": "#5e5680",
+                    "on-background": "#302950",
+                    "surface-bright": "#faf4ff",
+                    "secondary": "#8126cf",
+                    "error": "#b41340",
+                    "on-surface": "#302950",
+                    "surface-container-high": "#e6deff",
+                    "primary": "#4a40e0",
+                    "on-secondary-fixed": "#4f0089",
+                    "on-tertiary": "#e5f5ff",
+                    "primary-fixed": "#9795ff",
+                    "on-secondary-container": "#6900b4",
+                    "on-primary-container": "#14007e",
+                    "tertiary-fixed-dim": "#6cc3eb",
+                    "surface-dim": "#d8ceff",
+                    "surface-container": "#ece4ff",
+                    "surface": "#faf4ff",
+                    "primary-dim": "#3d30d4",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-dim": "#740ec2",
+                    "on-primary-fixed": "#000000",
+                    "primary-container": "#9795ff",
+                    "background": "#faf4ff",
+                    "on-secondary": "#fbefff",
+                    "surface-tint": "#4a40e0",
+                    "on-tertiary-fixed-variant": "#004f69",
+                    "secondary-container": "#e5c6ff",
+                    "inverse-surface": "#0f072e",
+                    "on-tertiary-container": "#00465d",
+                    "on-secondary-fixed-variant": "#7511c3",
+                    "error-container": "#f74b6d",
+                    "surface-container-low": "#f4eeff",
+                    "tertiary-fixed": "#7bd1fa",
+                    "inverse-primary": "#8582ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-bottom {
+            box-shadow: 0 10px 30px -15px rgba(74, 64, 224, 0.1);
+        }
+        .shadow-inner-white {
+            box-shadow: inset 0 2px 4px 0 rgba(255, 255, 255, 0.5);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf4ff]/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full shadow-[0_4px_20px_rgba(74,64,224,0.05)] no-border tonal-shift-bottom">
+<div class="flex items-center gap-3">
+<img alt="User avatar" class="w-10 h-10 rounded-full bg-surface-container-high object-cover" data-alt="Close-up portrait of a young professional man with a friendly smile, clean-shaven, in a brightly lit modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGNL3BvTBMPGqiqK7Dc78XD8l-1Qt3B5Ne6RGN4zS4yt1Vfqyj-lxNm4P-zLjrUG9bAYCujIuf4OQdu4CPER3f8MJfWHAtEtHDdyS6kfP574EVtBmaPPizxIp9DnWVT7AvA-Q85DqgyK_haCxyBc7yGoDmhKLepxeKkK6L7IM0hwWB8Mj7BtBe0IKZOJseQIbTDpWd4dU6qNETfC_TJB1nfrwUa9iNJIjpj5tNoXxV8uVyGiYnvDnOabS2pwEaWGHtjTtf4vY3-WB6"/>
+<span class="text-2xl font-black text-[#4a40e0] tracking-tighter">OnboardEase</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-indigo-50/50 transition-all scale-95 active:scale-90 duration-200 text-[#4a40e0]">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="pt-24 px-6 max-w-4xl mx-auto space-y-10">
+<!-- Hero Profile Section (Asymmetric Editorial Layout) -->
+<section class="relative">
+<div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col md:flex-row gap-8 items-center md:items-start overflow-hidden">
+<!-- Large Decorative Background Element -->
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-primary-container/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 w-40 h-40 flex-shrink-0 group">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary to-secondary rounded-xl rotate-6 group-hover:rotate-3 transition-transform duration-500"></div>
+<img alt="Alex Rivers" class="relative z-10 w-full h-full object-cover rounded-xl shadow-lg" data-alt="professional portrait of Alex Rivers, young engineering professional, soft office lighting, friendly and approachable look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_Lm9R84yx3wuqNZdP0cPXnb0h7Kzi7BIJzb6f7APQZ0lVXVeHL5UDLvb3a3Ne3-6xpQIXtALOjliWsmTwrCKTqQIM5YO6zZo-FljACMUg7jSrzwSrFOvedskxiGoArvNGt2Uyb3bXA2ZOmMZnQdGZ_2P2FrOMO5p_ysqg34YWRsVEzFr0zu-DlIgBDPUcCcdFBFbNPC5429MgHtJvIoWn3TI4jVK9hbfPMxR3ZXGVwOtPlQXn4sJ9VZyKu7Wa0f8C-Wrinb9nTqMC"/>
+<button class="absolute -bottom-2 -right-2 z-20 bg-primary text-on-primary p-2 rounded-full shadow-lg hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+</button>
+</div>
+<div class="relative z-10 flex flex-col gap-2 text-center md:text-left">
+<h1 class="text-4xl font-extrabold tracking-tight text-on-surface leading-tight">Alex Rivers</h1>
+<div class="flex flex-wrap justify-center md:justify-start gap-3 items-center mt-2">
+<span class="bg-surface-container text-primary font-bold px-4 py-1.5 rounded-full text-xs uppercase tracking-widest">New Joiner</span>
+<span class="text-on-surface-variant font-medium text-sm">• Engineering Team</span>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-semibold">Day 4 of Onboarding</span>
+</div>
+<p class="mt-4 text-on-surface-variant body-md max-w-md">Building the future of fluid interfaces. Currently completing the technical stack orientation and meeting the core infrastructure team.</p>
+</div>
+</div>
+</section>
+<!-- Bento Grid for Documents and Quick Actions -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Documents Upload (Main Bento Card) -->
+<div class="md:col-span-2 bg-surface-container-low rounded-xl p-8 space-y-6">
+<div class="flex justify-between items-center">
+<h2 class="text-xl font-bold tracking-tight">Required Documents</h2>
+<span class="text-xs font-bold text-primary bg-primary-container/20 px-3 py-1 rounded-full">3 OF 5 COMPLETE</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Doc Item -->
+<div class="bg-surface-container-lowest p-5 rounded-lg flex items-center gap-4 group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="task_alt" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Identity Proof</p>
+<p class="text-xs text-on-surface-variant">Verified on Monday</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Doc Item -->
+<div class="bg-surface-container-lowest p-5 rounded-lg flex items-center gap-4 group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="task_alt" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Offer Letter</p>
+<p class="text-xs text-on-surface-variant">Signed &amp; Stored</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Pending Doc -->
+<div class="bg-surface-container-lowest p-5 rounded-lg border-2 border-dashed border-outline-variant flex items-center gap-4 group hover:border-primary transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined" data-icon="upload_file">upload_file</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">Tax Information</p>
+<p class="text-xs text-error font-medium">Action Required</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="add_circle">add_circle</span>
+</div>
+<!-- Pending Doc -->
+<div class="bg-surface-container-lowest p-5 rounded-lg border-2 border-dashed border-outline-variant flex items-center gap-4 group hover:border-primary transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-outline">
+<span class="material-symbols-outlined" data-icon="upload_file">upload_file</span>
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm">NDA Agreement</p>
+<p class="text-xs text-on-surface-variant">Pending Review</p>
+</div>
+<span class="material-symbols-outlined text-outline-variant" data-icon="add_circle">add_circle</span>
+</div>
+</div>
+</div>
+<!-- Profile Completion Stats -->
+<div class="bg-gradient-to-br from-primary to-secondary rounded-xl p-8 text-on-primary flex flex-col justify-between">
+<div>
+<h3 class="text-lg font-bold mb-2">Completion</h3>
+<p class="text-on-primary/70 text-sm">Almost there! Your profile is 65% complete.</p>
+</div>
+<div class="mt-8 flex justify-center items-center">
+<div class="relative w-32 h-32">
+<svg class="w-full h-full transform -rotate-90">
+<circle cx="64" cy="64" fill="transparent" r="58" stroke="rgba(255,255,255,0.1)" stroke-width="8"></circle>
+<circle class="text-tertiary-container" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-dasharray="364" stroke-dashoffset="127" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center text-2xl font-black">65%</div>
+</div>
+</div>
+<button class="mt-8 bg-surface-container-lowest text-primary font-bold py-3 rounded-full hover:scale-105 transition-transform">
+                    Finish Setup
+                </button>
+</div>
+</section>
+<!-- Settings Links Section -->
+<section class="space-y-4">
+<h2 class="text-xl font-bold tracking-tight px-2">Account Settings</h2>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden">
+<a class="flex items-center justify-between p-6 hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="person_outline">person_outline</span>
+</div>
+<div>
+<p class="font-bold">Personal Information</p>
+<p class="text-xs text-on-surface-variant">Update your contact details and address</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-6 hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="lock_open">lock_open</span>
+</div>
+<div>
+<p class="font-bold">Security &amp; Password</p>
+<p class="text-xs text-on-surface-variant">Manage your credentials and 2FA</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-6 hover:bg-surface-container-low transition-colors group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="palette">palette</span>
+</div>
+<div>
+<p class="font-bold">Preferences</p>
+<p class="text-xs text-on-surface-variant">Theme and notification settings</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-6 hover:bg-error-container/10 transition-colors group" href="#">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-error-container/10 flex items-center justify-center text-error">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+</div>
+<div>
+<p class="font-bold text-error">Logout</p>
+<p class="text-xs text-error/60">Securely sign out of your session</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-error/40 group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-white/90 backdrop-blur-2xl shadow-[0_-10px_40px_rgba(48,41,80,0.06)] rounded-t-[3rem] z-50">
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-[#4a40e0] transition-colors tap-highlight-transparent active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-[#4a40e0] transition-colors tap-highlight-transparent active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="fact_check">fact_check</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Checklist</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-[#4a40e0] transition-colors tap-highlight-transparent active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Team</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 hover:text-[#4a40e0] transition-colors tap-highlight-transparent active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">FAQs</span>
+</button>
+<!-- Active Tab: Profile -->
+<button class="flex flex-col items-center justify-center bg-indigo-50 text-[#4a40e0] rounded-full px-6 py-2 tap-highlight-transparent active:scale-95 duration-300">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</button>
+</nav>
+</body></html>

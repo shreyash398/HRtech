@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#510017",
+                    "tertiary": "#006382",
+                    "on-primary": "#f4f1ff",
+                    "surface-variant": "#e1d8ff",
+                    "primary-fixed-dim": "#8885ff",
+                    "surface-container-highest": "#e1d8ff",
+                    "secondary-fixed-dim": "#dbb4ff",
+                    "outline": "#79719d",
+                    "outline-variant": "#b0a7d6",
+                    "on-tertiary-fixed": "#003041",
+                    "tertiary-container": "#7bd1fa",
+                    "tertiary-dim": "#005672",
+                    "inverse-on-surface": "#a097c5",
+                    "error-dim": "#a70138",
+                    "on-error": "#ffefef",
+                    "secondary-fixed": "#e5c6ff",
+                    "on-primary-fixed-variant": "#1a0099",
+                    "on-surface-variant": "#5e5680",
+                    "on-background": "#302950",
+                    "surface-bright": "#faf4ff",
+                    "secondary": "#8126cf",
+                    "error": "#b41340",
+                    "on-surface": "#302950",
+                    "surface-container-high": "#e6deff",
+                    "primary": "#4a40e0",
+                    "on-secondary-fixed": "#4f0089",
+                    "on-tertiary": "#e5f5ff",
+                    "primary-fixed": "#9795ff",
+                    "on-secondary-container": "#6900b4",
+                    "on-primary-container": "#14007e",
+                    "tertiary-fixed-dim": "#6cc3eb",
+                    "surface-dim": "#d8ceff",
+                    "surface-container": "#ece4ff",
+                    "surface": "#faf4ff",
+                    "primary-dim": "#3d30d4",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-dim": "#740ec2",
+                    "on-primary-fixed": "#000000",
+                    "primary-container": "#9795ff",
+                    "background": "#faf4ff",
+                    "on-secondary": "#fbefff",
+                    "surface-tint": "#4a40e0",
+                    "on-tertiary-fixed-variant": "#004f69",
+                    "secondary-container": "#e5c6ff",
+                    "inverse-surface": "#0f072e",
+                    "on-tertiary-container": "#00465d",
+                    "on-secondary-fixed-variant": "#7511c3",
+                    "error-container": "#f74b6d",
+                    "surface-container-low": "#f4eeff",
+                    "tertiary-fixed": "#7bd1fa",
+                    "inverse-primary": "#8582ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Inter"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf4ff]/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_4px_20px_rgba(74,64,224,0.05)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="Alex Rivers" class="w-full h-full object-cover" data-alt="Close-up portrait of a friendly professional person with a warm smile, soft studio lighting, high-end editorial feel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDLWGyVjLj8scWvsha7Cbv4g63mp5c3aP4T9qrtvnEzX9pe1bV2t7S_2jgkFIwtJjRqeyqnTpeX-zOOEzHqMwzBdgHl0ORxw5eAH3JGcnm6MwoLBjb3iMmnBFzrcR9uYgnbSoPlUZjtT1Jh3g9pBESfxXra7SYfIwQ3CGyYcjHd7asUQ2ph3gNWRvI9NH8TFhq_z5NLpW6iJht_zz1HhJJiL17u9N5UGCOQa1SS_92qyBBc0EzKyJbtbnz8XNtCujy8Y2jW4_k4M1p"/>
+</div>
+<span class="font-inter tracking-tight font-bold text-lg text-[#4a40e0]">OnboardEase</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#4a40e0] p-2 hover:bg-indigo-50/50 transition-all rounded-full scale-95 active:scale-90 duration-200">notifications</button>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto flex flex-col items-center justify-center min-h-[795px]">
+<!-- Welcome Hero Section -->
+<div class="relative w-full mb-12 flex flex-col md:flex-row items-center gap-12">
+<!-- Content -->
+<div class="flex-1 text-center md:text-left z-10">
+<span class="inline-block px-4 py-1.5 rounded-full bg-surface-container text-primary font-bold text-sm tracking-widest uppercase mb-6">Day 1 • Welcome Home</span>
+<h1 class="text-5xl md:text-7xl font-black text-on-surface tracking-tighter mb-6 leading-[0.9] text-balance">
+                    Welcome, <span class="text-primary">Alex!</span>
+</h1>
+<p class="text-on-surface-variant text-lg md:text-xl leading-relaxed max-w-xl mb-10 text-balance font-medium">
+                    We're thrilled to have you join the Engineering team. Your journey at OnboardEase starts here—let's make your first week incredible.
+                </p>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary px-10 py-5 rounded-full font-bold text-lg shadow-xl shadow-primary/20 hover:scale-105 active:scale-95 transition-all w-full sm:w-auto">
+                        Start Your Journey
+                    </button>
+<button class="bg-surface-container-low text-on-surface-variant px-10 py-5 rounded-full font-bold text-lg hover:bg-surface-container transition-all w-full sm:w-auto">
+                        View Schedule
+                    </button>
+</div>
+</div>
+<!-- Illustration Container with Bento-like structure -->
+<div class="flex-1 relative w-full aspect-square md:aspect-auto h-[400px] md:h-[600px] flex items-center justify-center">
+<!-- Abstract Glows -->
+<div class="absolute inset-0 bg-primary/5 rounded-full blur-[100px]"></div>
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-tertiary-container/20 rounded-full blur-[80px]"></div>
+<!-- Floating Elements -->
+<div class="relative w-full h-full">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[85%] aspect-square rounded-xl overflow-hidden shadow-2xl shadow-indigo-900/10">
+<img alt="Modern office environment" class="w-full h-full object-cover" data-alt="Sun-drenched modern minimalist office space with vibrant plants and warm wooden accents, bright welcoming atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJy8vHd2WDCVbGby71XwojWIu57rU6udRq1WhLY5jDeN1to9-KSYi0e1BeRR9RnOAWZzPQDBbmEysutwq1peZhUo7uIATSREyWF1CgyD4zl8NsnU_Wgtm2-mfGMKzg50Zp-gztz8joeGvDMnrxXzsiiQdLQvN0V0SKaM543ZgrybZPZPDjdHzM5VDILym9MVHcNM4vDNSVid04I_mT_88jKq9_jFbHn5_UHlIaZpeY9oC4SSUZewxmmHw3sBUeqklOY3tmQN3VTG-k"/>
+</div>
+<!-- Overlay Card 1 -->
+<div class="absolute top-[10%] right-0 glass-panel p-6 rounded-lg shadow-xl border border-white/20 max-w-[200px]">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">groups</span>
+<span class="font-bold text-sm">Your Team</span>
+</div>
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
+<img alt="team" data-alt="portrait of a male coworker" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCJVrQMLTILg0hYY9qmeQmH-Iyi7O0ekLIXmhsd5AdRv5q1IjwULBBs8lAizAfyXk0SLBFyhWQnetuEyF8YCuEt56cgYJBge-MYxJq_4AyhqohfH7fgKMPN4vkdjMSLmlL0LZ-RG7p52UjbnMPHoQ_RO5tZFNT6IQ00FN5S3Q5AufuboWczu9vO0_rAt7JxEY8cMZ-hzpCzDz1h3d4qWHKffnYBxe4oJNLl3zfcxnjWoZSSLCkYKKr6v0BbPe5Xlhy6oNQKOnPCqFr"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200 overflow-hidden">
+<img alt="team" data-alt="portrait of a female coworker" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdPbJSnzAopbUaS6VNKgSkchXdDY_CGeXTvluuF3fjt2F3jOQZiKHCFDBS9UhXAJzr63pt-IeZSxJPJmy8loClVDudZSbHpfqmxvTx6dsVCEen3lsSlMQZpnsm47Dx2SqaJoxYHdsKf7gwG-7MbMu-Zhl7aja2inXRmGizmjMei_HVm-1ZF94o1s0MLAdQNnERQZN1L2kUAYyYY4TVbYHAOKkaMSuPD9P6Iora74WEldR52tdIBaknPbiQWpnFPVsSUzBHq0PNpcON"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary text-[10px] flex items-center justify-center text-white font-bold">+12</div>
+</div>
+</div>
+<!-- Overlay Card 2 -->
+<div class="absolute bottom-[10%] left-0 glass-panel p-5 rounded-lg shadow-xl border border-white/20">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">fact_check</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Today's Focus</p>
+<p class="font-bold text-on-surface">Meet your Mentor</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Stats / Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 shadow-[0_10px_40px_rgba(48,41,80,0.04)] hover:shadow-lg transition-all border border-transparent hover:border-outline-variant/10">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<h3 class="text-xl font-bold tracking-tight">Onboarding Flow</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Complete your initial setup and profile configuration in just 10 minutes.</p>
+<div class="mt-2 w-full h-3 bg-surface-container-low rounded-full overflow-hidden">
+<div class="h-full w-[15%] bg-gradient-to-r from-secondary to-tertiary-container rounded-full"></div>
+</div>
+<span class="text-[10px] font-bold text-primary uppercase">15% Completed</span>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 shadow-[0_10px_40px_rgba(48,41,80,0.04)] hover:shadow-lg transition-all border border-transparent hover:border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">chat_bubble_outline</span>
+<h3 class="text-xl font-bold tracking-tight">Support 24/7</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Your buddy, Sarah, is online and ready to answer any questions you have.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group mt-2" href="#">
+                    Say Hi 
+                    <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col gap-4 shadow-[0_10px_40px_rgba(48,41,80,0.04)] hover:shadow-lg transition-all border border-transparent hover:border-outline-variant/10">
+<span class="material-symbols-outlined text-tertiary text-4xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h3 class="text-xl font-bold tracking-tight">Resource Hub</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed">Access internal tools, hardware setup guides, and team wikis instantly.</p>
+<div class="flex gap-2 mt-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-xs">description</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-xs">terminal</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center">
+<span class="material-symbols-outlined text-xs">link</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- NavigationDrawer (Mobile suppressed, visible structure in logic if needed but user requested welcome screen focal point) -->
+<!-- Shell logic: Navigation bars only for top-level destinations. As this is a welcome/entry screen, focus is prioritized. -->
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-2xl shadow-[0_-10px_40px_rgba(48,41,80,0.06)] z-50 rounded-t-xl">
+<div class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/40 text-[#4a40e0] dark:text-indigo-200 rounded-full px-6 py-2 tap-highlight-transparent active:scale-95 duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] transition-colors">
+<span class="material-symbols-outlined">fact_check</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Checklist</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] transition-colors">
+<span class="material-symbols-outlined">groups</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Team</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

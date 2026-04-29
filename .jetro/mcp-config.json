@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "jetro": {
+      "command": "C:\\Users\\hp\\.jetro\\runtime\\node-win32-x64.exe",
+      "args": [
+        "C:\\Users\\hp\\.jetro\\mcp-server\\index.js"
+      ],
+      "env": {
+        "JET_WORKSPACE": "c:\\Users\\hp\\HrTech v2",
+        "JET_API_URL": "https://api.jetro.ai",
+        "JET_JWT": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjJiMzZhYjQxYTczOTJlMTRlNjM1ZmRlM2M2YWYwOWZlYmFhM2YyZDYiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vamV0cm8tY2RhZWYiLCJhdWQiOiJqZXRyby1jZGFlZiIsImF1dGhfdGltZSI6MTc3NzQ0MjgxMywidXNlcl9pZCI6IlU2QWVEc0wzVGtYRHVURWpiWW1vTFBLejBMSjMiLCJzdWIiOiJVNkFlRHNMM1RrWER1VEVqYlltb0xQS3owTEozIiwiaWF0IjoxNzc3NDQyODEzLCJleHAiOjE3Nzc0NDY0MTMsImVtYWlsIjoic2hyZXlhc2gua3VuZGFsa2FyQGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJmaXJlYmFzZSI6eyJpZGVudGl0aWVzIjp7ImVtYWlsIjpbInNocmV5YXNoLmt1bmRhbGthckBnbWFpbC5jb20iXX0sInNpZ25faW5fcHJvdmlkZXIiOiJwYXNzd29yZCJ9fQ.IKch9otwF6C02vkLm5Jl7OsIQ6ljsmgfAbV0nrarP7edD5fBXo5TkA9SFoYv2FnW8lTQ7LmdkkJUPumgkTptXCX5Hpqw3V9aokIc1fdhKng_AmOovSJHHU1KoXn9rRc4yTPqP0CE98aZbdLIkFrltEUNXsCJTQoVB3xt0qrtLTypxt_mJVaIw2J9qrnfZe55quoauXkIG2f_fk95LTNlAJ8GvZDFV87gAFRtRxXzuNSFtvygl45BSob1P6Kix7XwbW5_Nngr6mzM2i-4r3Yca-w6I63OGzy8giqXrrSFbkjnr00i8IGpqhIZRAxEeWIhU1aKtChO0R64efMjGkTrDA",
+        "PATH": "C:\\Users\\hp\\.jetro\\runtime;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\Program Files (x86)\\Common Files\\Intel\\Shared Libraries\\redist\\intel64\\compiler;C:\\windows\\system32;C:\\windows;C:\\windows\\System32\\Wbem;C:\\windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\HP\\HP One Agent;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\dotnet\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR;C:\\Program Files\\nodejs\\;C:\\Program Files\\Git\\cmd;C:\\Users\\hp\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\hp\\AppData\\Local\\atom\\bin;C:\\Users\\hp\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\hp\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\hp\\AppData\\Roaming\\npm;C:\\Users\\hp\\.bun\\bin;C:\\Users\\hp\\.bun\\bin;C:\\Users\\hp\\AppData\\Local\\Python\\bin"
+      }
+    }
+  }
+}

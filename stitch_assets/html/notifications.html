@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notifications - OnboardEase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#510017",
+                        "tertiary": "#006382",
+                        "on-primary": "#f4f1ff",
+                        "surface-variant": "#e1d8ff",
+                        "primary-fixed-dim": "#8885ff",
+                        "surface-container-highest": "#e1d8ff",
+                        "secondary-fixed-dim": "#dbb4ff",
+                        "outline": "#79719d",
+                        "outline-variant": "#b0a7d6",
+                        "on-tertiary-fixed": "#003041",
+                        "tertiary-container": "#7bd1fa",
+                        "tertiary-dim": "#005672",
+                        "inverse-on-surface": "#a097c5",
+                        "error-dim": "#a70138",
+                        "on-error": "#ffefef",
+                        "secondary-fixed": "#e5c6ff",
+                        "on-primary-fixed-variant": "#1a0099",
+                        "on-surface-variant": "#5e5680",
+                        "on-background": "#302950",
+                        "surface-bright": "#faf4ff",
+                        "secondary": "#8126cf",
+                        "error": "#b41340",
+                        "on-surface": "#302950",
+                        "surface-container-high": "#e6deff",
+                        "primary": "#4a40e0",
+                        "on-secondary-fixed": "#4f0089",
+                        "on-tertiary": "#e5f5ff",
+                        "primary-fixed": "#9795ff",
+                        "on-secondary-container": "#6900b4",
+                        "on-primary-container": "#14007e",
+                        "tertiary-fixed-dim": "#6cc3eb",
+                        "surface-dim": "#d8ceff",
+                        "surface-container": "#ece4ff",
+                        "surface": "#faf4ff",
+                        "primary-dim": "#3d30d4",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-dim": "#740ec2",
+                        "on-primary-fixed": "#000000",
+                        "primary-container": "#9795ff",
+                        "background": "#faf4ff",
+                        "on-secondary": "#fbefff",
+                        "surface-tint": "#4a40e0",
+                        "on-tertiary-fixed-variant": "#004f69",
+                        "secondary-container": "#e5c6ff",
+                        "inverse-surface": "#0f072e",
+                        "on-tertiary-container": "#00465d",
+                        "on-secondary-fixed-variant": "#7511c3",
+                        "error-container": "#f74b6d",
+                        "surface-container-low": "#f4eeff",
+                        "tertiary-fixed": "#7bd1fa",
+                        "inverse-primary": "#8582ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-bottom {
+            box-shadow: 0 4px 30px rgba(74, 64, 224, 0.05);
+        }
+        .shadow-inner-white {
+            box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.8);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf4ff]/80 dark:bg-slate-950/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full no-border tonal-shift-bottom shadow-[0_4px_20px_rgba(74,64,224,0.05)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a young professional man with a friendly smile, soft natural lighting, modern office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1cJSjtuJghNk5Vgp1TwMkXcQugpB_rxbH4W43blLFOl8rpNRj7OfB0l4LteLVeSzsE6Rs5FAUBIPLipAPKHuVN77VSpxeXqpgEjJHIoyJVH2aAo5LVeStxOaSZ5JRlFDJTtLolYrZzoXAvdmx1wBjtTLCbuCYyJG2-xdfXVxBwPP47WM3vYYKRkatr-7G0datkjtgYhbZzW-EYmjOIc-_BoDsZGBBTTqVDs-Lf-6erWj0tZBvB6aMwCQ8_ZEUuLfgfVPNIh1CsT6E"/>
+</div>
+<span class="font-inter tracking-tight font-bold text-lg text-[#4a40e0] dark:text-[#9795ff]">OnboardEase</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#4a40e0] p-2 hover:bg-indigo-50/50 rounded-full transition-all scale-95 active:scale-90 duration-200" data-icon="notifications">notifications</button>
+<div class="text-2xl font-black text-[#4a40e0] dark:text-[#9795ff] tracking-tighter hidden md:block">OnboardEase</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-6xl mx-auto">
+<!-- Editorial Header -->
+<div class="mb-12">
+<h1 class="text-[3.5rem] font-black leading-tight tracking-tighter text-primary mb-2">Updates</h1>
+<p class="text-on-surface-variant text-lg font-medium">Welcome back, Alex. Here is what's happening on Day 4.</p>
+</div>
+<!-- Categorized Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Main Notifications List (Left/Center Column) -->
+<div class="md:col-span-8 flex flex-col gap-6">
+<!-- Category Section: Action Required -->
+<div class="space-y-4">
+<div class="flex items-center justify-between px-2">
+<h2 class="text-sm font-extrabold uppercase tracking-widest text-secondary">Action Required</h2>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold">2 Tasks</span>
+</div>
+<!-- Task Reminder Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-8 flex gap-6 items-start shadow-[0_20px_50px_rgba(74,64,224,0.04)] relative overflow-hidden group transition-all hover:translate-y-[-4px]">
+<div class="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-primary to-primary-container"></div>
+<div class="w-14 h-14 rounded-2xl bg-primary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="fact_check">fact_check</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold tracking-tight text-on-surface">IT Equipment Setup</h3>
+<span class="text-xs font-medium text-outline">10m ago</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">Your hardware bundle has been delivered. Please confirm receipt and schedule your remote setup with the IT concierge.</p>
+<div class="flex gap-3">
+<button class="px-6 py-2.5 bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-full text-sm font-bold shadow-lg shadow-primary/20 active:scale-95 transition-transform">Schedule Now</button>
+<button class="px-6 py-2.5 bg-surface-container-low text-on-surface-variant rounded-full text-sm font-bold hover:bg-surface-container-high transition-colors">Dismiss</button>
+</div>
+</div>
+</div>
+<!-- Task Reminder Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-8 flex gap-6 items-start shadow-[0_20px_50px_rgba(74,64,224,0.04)] relative overflow-hidden transition-all hover:translate-y-[-4px]">
+<div class="absolute top-0 left-0 w-1.5 h-full bg-gradient-to-b from-secondary to-secondary-fixed"></div>
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="edit_document">edit_document</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold tracking-tight text-on-surface">Compliance Handbook</h3>
+<span class="text-xs font-medium text-outline">2h ago</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">Please review and digitally sign the Engineering Standards of Practice document.</p>
+<div class="w-full bg-surface-container rounded-full h-3 mb-4 overflow-hidden">
+<div class="bg-gradient-to-r from-secondary to-tertiary-container h-full rounded-full" style="width: 65%;"></div>
+</div>
+<button class="px-6 py-2.5 bg-on-surface text-surface-container-lowest rounded-full text-sm font-bold active:scale-95 transition-transform">Review Document</button>
+</div>
+</div>
+</div>
+<!-- Category Section: Team & Culture -->
+<div class="space-y-4 mt-8">
+<div class="flex items-center justify-between px-2">
+<h2 class="text-sm font-extrabold uppercase tracking-widest text-tertiary">Community</h2>
+<span class="text-xs font-medium text-outline">New Messages</span>
+</div>
+<!-- Team Welcome Card -->
+<div class="bg-surface-container-low rounded-xl p-6 flex items-center gap-5 transition-all hover:bg-surface-container">
+<div class="relative">
+<div class="w-16 h-16 rounded-full border-4 border-white shadow-md overflow-hidden">
+<img alt="Team member" class="w-full h-full object-cover" data-alt="Portrait of a smiling woman with glasses, colorful creative office background, soft depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkHHUJ0eC1tpLrr498d1HR5YykGceuG8yTxiCStjeWfDtPv5j3DI7yKaSX22LV2VfIbLWTyGFD4HiULKR0U7VEUyyV3HrQDwVnamwZdZQw1w3AWQiaQQiecIT9_-0YzKDNVqzD5ukkFvPeeEOiQmlshr9iZhpI0rU5PJHB05u9fFa1PywTg1zGO5tJdZ-WsXbf674bcHGdpvsv3okXE4zaRiN1tRiszxSLZ3Olr_7ZsyOswurtqJa2BELUguWN76rM_fw34pcn6s8E"/>
+</div>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 bg-tertiary rounded-full flex items-center justify-center border-2 border-white">
+<span class="material-symbols-outlined text-[14px] text-white" data-icon="chat">chat</span>
+</div>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-on-surface">Sarah Williams <span class="font-normal text-on-surface-variant">welcomed you</span></h4>
+<p class="text-sm text-on-surface-variant italic">"Hey Alex! So glad you joined the engineering pod. Let's grab a virtual coffee tomorrow?"</p>
+<span class="text-[10px] uppercase font-bold text-outline mt-2 block">Engineering Lead • 4h ago</span>
+</div>
+<button class="material-symbols-outlined text-primary p-2 bg-white rounded-full shadow-sm hover:scale-110 transition-transform" data-icon="reply">reply</button>
+</div>
+<!-- Platform Update Card -->
+<div class="bg-white rounded-xl p-6 flex gap-5 items-start border-l-4 border-tertiary-container shadow-sm">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary" data-icon="campaign">campaign</span>
+</div>
+<div>
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-bold text-on-surface">Platform Update v2.4</h4>
+<span class="text-xs text-outline">Yesterday</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">We've updated the Team Directory. You can now see project tags on every colleague's profile to find subject matter experts faster.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Rail (Right Column) -->
+<div class="md:col-span-4 sticky top-24 space-y-8">
+<!-- Progress Summary Card -->
+<div class="bg-primary p-8 rounded-xl text-on-primary shadow-2xl shadow-primary/20 relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-2xl font-bold tracking-tight mb-2">Alex Rivers</h3>
+<p class="text-on-primary/70 text-sm mb-6">Day 4 of Onboarding</p>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-xs font-bold uppercase tracking-widest mb-2">
+<span>Orientation Progress</span>
+<span>72%</span>
+</div>
+<div class="w-full bg-white/20 rounded-full h-2 overflow-hidden">
+<div class="bg-white h-full rounded-full" style="width: 72%;"></div>
+</div>
+</div>
+<p class="text-xs text-on-primary/80 leading-relaxed">You're doing great! Complete 2 more tasks to finish the "First Week Essentials" track.</p>
+</div>
+</div>
+<!-- Decorative Background Element -->
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-white/10 rounded-full blur-3xl"></div>
+</div>
+<!-- Suggested Actions -->
+<div class="bg-surface-container rounded-xl p-6">
+<h3 class="text-sm font-extrabold uppercase tracking-widest text-on-surface-variant mb-4">Quick Links</h3>
+<div class="space-y-2">
+<a class="flex items-center justify-between p-3 rounded-lg hover:bg-white transition-colors group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="help_center">help_center</span>
+<span class="text-sm font-semibold">Support Center</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-3 rounded-lg hover:bg-white transition-colors group" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-sm font-semibold">Onboarding Perks</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-2xl rounded-t-[3rem] z-50 no-border shadow-inner-white shadow-[0_-10px_40px_rgba(48,41,80,0.06)]">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] dark:hover:text-[#9795ff] transition-colors tap-highlight-transparent active:scale-95 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-indigo-50 dark:bg-indigo-900/40 text-[#4a40e0] dark:text-indigo-200 rounded-full px-6 py-2 transition-all tap-highlight-transparent active:scale-95 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="fact_check">fact_check</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Checklist</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] dark:hover:text-[#9795ff] transition-colors tap-highlight-transparent active:scale-95 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="groups">groups</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Team</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] dark:hover:text-[#9795ff] transition-colors tap-highlight-transparent active:scale-95 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="quiz">quiz</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">FAQs</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#4a40e0] dark:hover:text-[#9795ff] transition-colors tap-highlight-transparent active:scale-95 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+<!-- Background Decorative Gradients -->
+<div class="fixed top-0 right-0 -z-10 w-[500px] h-[500px] bg-primary/5 rounded-full blur-3xl opacity-50 pointer-events-none"></div>
+<div class="fixed bottom-0 left-0 -z-10 w-[600px] h-[600px] bg-secondary/5 rounded-full blur-3xl opacity-40 pointer-events-none"></div>
+</body></html>

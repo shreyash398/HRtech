@@ -1,0 +1,512 @@
+/* ═══════════════════════════════════════════════════
+   Dashboard — Polished Premium Styles
+   ═══════════════════════════════════════════════════ */
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  padding-bottom: 2rem;
+}
+
+/* ── Welcome Header ── */
+.dash-welcome {
+  padding-top: 0.5rem;
+}
+
+.dash-welcome-tag {
+  font-size: 0.625rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--primary);
+  opacity: 0.6;
+  margin-bottom: 0.5rem;
+}
+
+.dash-welcome-title {
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--on-surface);
+  margin: 0;
+}
+
+.dash-name-gradient {
+  background: linear-gradient(135deg, #4F46E5, #7C3AED);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dash-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding: 0.375rem 0.875rem;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.dash-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.dash-status-text {
+  font-size: 0.625rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--on-surface-variant);
+}
+
+/* ── Progress Card ── */
+.dash-progress-card {
+  position: relative;
+  padding: 2rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px rgba(74, 64, 224, 0.08);
+  overflow: hidden;
+}
+
+.dash-progress-glow {
+  position: absolute;
+  top: -60px;
+  right: -40px;
+  width: 160px;
+  height: 160px;
+  background: var(--primary);
+  filter: blur(80px);
+  opacity: 0.12;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dash-progress-glow-2 {
+  position: absolute;
+  bottom: -40px;
+  left: -20px;
+  width: 100px;
+  height: 100px;
+  background: var(--secondary);
+  filter: blur(60px);
+  opacity: 0.08;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dash-progress-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.dash-progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.dash-progress-title {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: var(--on-surface);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.dash-progress-sub {
+  font-size: 0.8125rem;
+  color: var(--on-surface-variant);
+  margin-top: 0.25rem;
+}
+
+.dash-progress-percent {
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: var(--primary);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.dash-progress-percent span {
+  font-size: 1rem;
+  font-weight: 700;
+  opacity: 0.5;
+}
+
+.dash-progress-track {
+  height: 10px;
+  background: rgba(74, 64, 224, 0.06);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(74, 64, 224, 0.05);
+}
+
+.dash-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #4F46E5, #7C3AED);
+  box-shadow: 0 0 16px rgba(74, 64, 224, 0.35);
+}
+
+.dash-milestone-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.dash-milestone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.dash-milestone-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(176, 167, 214, 0.3);
+  color: var(--on-surface-variant);
+  font-size: 0.625rem;
+  font-weight: 800;
+  transition: all 0.3s ease;
+}
+
+.dash-milestone.complete .dash-milestone-circle {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+  box-shadow: 0 2px 8px rgba(74, 64, 224, 0.25);
+}
+
+.dash-milestone.active .dash-milestone-circle {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(74, 64, 224, 0.08);
+  box-shadow: 0 0 0 4px rgba(74, 64, 224, 0.1);
+  transform: scale(1.15);
+}
+
+.dash-milestone.pending .dash-milestone-circle {
+  opacity: 0.4;
+}
+
+.dash-milestone-label {
+  font-size: 0.5625rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--on-surface-variant);
+  opacity: 0.5;
+}
+
+.dash-milestone.active .dash-milestone-label {
+  color: var(--primary);
+  opacity: 1;
+}
+
+.dash-milestone.complete .dash-milestone-label {
+  opacity: 0.7;
+}
+
+/* ── Focus Card ── */
+.dash-focus-card {
+  padding: 1.75rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 8px 32px rgba(74, 64, 224, 0.08);
+}
+
+.dash-focus-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.dash-focus-title {
+  font-size: 1.0625rem;
+  font-weight: 800;
+  color: var(--on-surface);
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.dash-focus-badge {
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--primary);
+  padding: 0.25rem 0.75rem;
+  background: rgba(74, 64, 224, 0.08);
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dash-focus-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.dash-focus-item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.875rem 1rem;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.dash-focus-item:hover {
+  background: rgba(255, 255, 255, 0.9);
+  transform: translateX(4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.dash-focus-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dash-focus-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dash-focus-item-title {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--on-surface);
+  line-height: 1.3;
+}
+
+.dash-focus-item-time {
+  font-size: 0.625rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-top: 0.125rem;
+  opacity: 0.7;
+}
+
+.dash-focus-chevron {
+  color: var(--outline);
+  opacity: 0.3;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.dash-focus-item:hover .dash-focus-chevron {
+  opacity: 0.8;
+  color: var(--primary);
+  transform: translateX(2px);
+}
+
+/* ── Action Tiles ── */
+.dash-actions-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.875rem;
+}
+
+.dash-action-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.75rem 1rem;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.dash-action-tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(74, 64, 224, 0.12);
+  border-color: rgba(74, 64, 224, 0.15);
+}
+
+.dash-action-tile:active {
+  transform: scale(0.97);
+}
+
+.dash-action-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.875rem;
+  transition: transform 0.3s;
+}
+
+.dash-action-tile:hover .dash-action-icon {
+  transform: scale(1.1);
+}
+
+.dash-action-label {
+  font-size: 0.8125rem;
+  font-weight: 800;
+  color: var(--on-surface);
+  line-height: 1.2;
+}
+
+.dash-action-arrow {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: var(--outline);
+  opacity: 0.3;
+  transition: all 0.2s;
+}
+
+.dash-action-tile:hover .dash-action-arrow {
+  opacity: 0.6;
+  color: var(--primary);
+  transform: translateX(2px);
+}
+
+/* ── Concierge Banner ── */
+.dash-concierge {
+  position: relative;
+  padding: 1.75rem 1.5rem;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, #4F46E5, #7C3AED, #6D28D9);
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(79, 70, 229, 0.3);
+  transition: all 0.3s ease;
+}
+
+.dash-concierge:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 50px rgba(79, 70, 229, 0.4);
+}
+
+.dash-concierge:active {
+  transform: scale(0.98);
+}
+
+.dash-concierge-orb {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dash-concierge-orb-2 {
+  position: absolute;
+  bottom: -20px;
+  left: 30%;
+  width: 80px;
+  height: 80px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.dash-concierge-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dash-concierge-icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 0.875rem;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.dash-concierge-text {
+  flex: 1;
+}
+
+.dash-concierge-text h3 {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: white;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.dash-concierge-text p {
+  font-size: 0.6875rem;
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+  margin-top: 0.125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.dash-concierge-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.dash-concierge:hover .dash-concierge-btn {
+  background: rgba(255, 255, 255, 0.3);
+}
